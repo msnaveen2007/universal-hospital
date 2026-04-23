@@ -1,0 +1,104 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8fbff;
+}
+
+.top-bar {
+  background: #0b5ed7;
+  color: white;
+  font-size: 14px;
+}
+
+.navbar-brand span {
+  color: #ffc107;
+}
+
+.hero {
+  background: linear-gradient(rgba(13, 110, 253, 0.75), rgba(13, 110, 253, 0.75)),
+    url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero-box {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.section-title {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #ffc107;
+  margin-top: 8px;
+  border-radius: 5px;
+}
+
+.card-custom {
+  border: none;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card-custom:hover {
+  transform: translateY(-6px);
+}
+
+.service-img,
+.doctor-img,
+.gallery-img,
+.pharmacy-img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.service-img {
+  height: 230px;
+}
+
+.doctor-img {
+  height: 280px;
+}
+
+.gallery-img {
+  height: 250px;
+  border-radius: 15px;
+}
+
+.pharmacy-img {
+  height: 220px;
+}
+
+.page-header {
+  background: linear-gradient(rgba(13,110,253,0.8), rgba(13,110,253,0.8)),
+    url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 70px 0;
+}
+
+.footer {
+  background: #0a2d62;
+  color: white;
+  margin-top: 60px;
+}
+
+.footer a {
+  color: #ffc107;
+  text-decoration: none;
+}
